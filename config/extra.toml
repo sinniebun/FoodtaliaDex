@@ -1,0 +1,44 @@
+[[ballsdex.packages]]
+location = "git+https://github.com/flaree/ballsdex-frames@v0.0.9"
+path = "frames"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/cewlgruyere/ReCol@1.0.0"
+path = "ReCollection"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/cewlgruyere/SpecialBonuses@v1.0.0"
+path = "SpecialBonuses"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MapsDex-Team/BallsDex-AntiFarm-Pack@0.0.1"
+path = "antifarm"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/hiboman/BallsDex-CardStudio-Pack@0.0.2"
+path = "cardstudio"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Caylies/Plugin@0.1.0b4"
+path = "plugin"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/cewlgruyere/Leaderboard-BD@v1.0.51"
+path = "leaderboard"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MapsDex-Team/BallsDex-Rarity-Pack@0.0.5"
+path = "rarity"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/flaree/ballsdex-collector@v0.0.4"
+path = "collector"
+enabled = true
